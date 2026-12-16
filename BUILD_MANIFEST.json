@@ -1,0 +1,11 @@
+{
+  "node": "Push2Repo",
+  "repo": "FacePrintPay/Push2Repo",
+  "docker": "Dockerfile",
+  "vercel": "vercel.json",
+  "notebook": "notebooks/Push2Repo_aios.ipynb",
+  "canvas": "canvas.html",
+  "sponsorship": "sponsorship.html",
+  "files": 17,
+  "ts": "2026-12-16T12:58:17Z"
+}
